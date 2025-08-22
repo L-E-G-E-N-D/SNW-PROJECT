@@ -1,0 +1,936 @@
+/* Modern Color Palette */
+:root {
+  --primary-color: #2196F3;
+  --secondary-color: rgb(3, 169, 244);
+  --accent-color: #FF4081;
+  --background-color: #f8f9fa;
+  --text-color: #ffffff;
+  --card-bg: rgb(0, 0, 0);
+}
+
+body, h1, h2, h3, p, ul, li, a {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  line-height: 1.6;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  transition: all 0.3s ease;
+  background-color: black;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  align-items: center;
+  margin-top: 140px;
+  background-color: #000000;
+  margin-left: auto;
+  margin-right: auto;
+  height: 300px;
+  padding: 40px;
+  border: 2px solid white;
+}
+
+
+
+.glitch-wrapper {
+   width: 100%;
+   height: 100%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   background-color: #000000;
+}
+
+.glitch {
+   position: relative;
+   font-size: 60px;
+   font-weight: 700;
+   line-height: 1.2;
+   color: #00ffd9;
+   letter-spacing: 4px;
+   animation: shift 4s ease-in-out infinite alternate;
+   z-index: 1;
+}
+
+.glitch:before {
+   content: attr(data-glitch);
+   position: absolute;
+   top: 0;
+   left: -2px;
+   text-shadow: -1px 0 #ff00e2;
+   width: 100%;
+   color: #00ffd9;
+   background-color: #000000;
+   overflow: hidden;
+   clip: rect(0, 900px, 0, 0);
+   animation: noise-before 3s infinite linear alternate-reverse;
+}
+
+.glitch:after {
+   content: attr(data-glitch);
+   position: absolute;
+   top: 0;
+   left: 2px;
+   text-shadow: 1px 0 #ff0000;
+   width: 100%;
+   color: #00ffd9;
+   background-color: #000000;
+   overflow: hidden;
+   clip: rect(0, 900px, 0, 0);
+   animation: noise-after 2s infinite linear alternate-reverse;
+}
+
+@keyframes noise-before {
+   0% {
+      clip: rect(61px, 9999px, 52px, 0);
+   }
+
+   5% {
+      clip: rect(33px, 9999px, 144px, 0);
+   }
+
+   10% {
+      clip: rect(121px, 9999px, 115px, 0);
+   }
+
+   15% {
+      clip: rect(144px, 9999px, 162px, 0);
+   }
+
+   20% {
+      clip: rect(62px, 9999px, 180px, 0);
+   }
+
+   25% {
+      clip: rect(34px, 9999px, 42px, 0);
+   }
+
+   30% {
+      clip: rect(147px, 9999px, 179px, 0);
+   }
+
+   35% {
+      clip: rect(99px, 9999px, 63px, 0);
+   }
+
+   40% {
+      clip: rect(188px, 9999px, 122px, 0);
+   }
+
+   45% {
+      clip: rect(154px, 9999px, 14px, 0);
+   }
+
+   50% {
+      clip: rect(63px, 9999px, 37px, 0);
+   }
+
+   55% {
+      clip: rect(161px, 9999px, 147px, 0);
+   }
+
+   60% {
+      clip: rect(109px, 9999px, 175px, 0);
+   }
+
+   65% {
+      clip: rect(157px, 9999px, 88px, 0);
+   }
+
+   70% {
+      clip: rect(173px, 9999px, 131px, 0);
+   }
+
+   75% {
+      clip: rect(62px, 9999px, 70px, 0);
+   }
+
+   80% {
+      clip: rect(24px, 9999px, 153px, 0);
+   }
+
+   85% {
+      clip: rect(138px, 9999px, 40px, 0);
+   }
+
+   90% {
+      clip: rect(79px, 9999px, 136px, 0);
+   }
+
+   95% {
+      clip: rect(25px, 9999px, 34px, 0);
+   }
+
+   100% {
+      clip: rect(173px, 9999px, 166px, 0);
+   }
+}
+
+@keyframes noise-after {
+   0% {
+      clip: rect(26px, 9999px, 33px, 0);
+   }
+
+   5% {
+      clip: rect(140px, 9999px, 198px, 0);
+   }
+
+   10% {
+      clip: rect(184px, 9999px, 89px, 0);
+   }
+
+   15% {
+      clip: rect(121px, 9999px, 6px, 0);
+   }
+
+   20% {
+      clip: rect(181px, 9999px, 99px, 0);
+   }
+
+   25% {
+      clip: rect(154px, 9999px, 133px, 0);
+   }
+
+   30% {
+      clip: rect(134px, 9999px, 169px, 0);
+   }
+
+   35% {
+      clip: rect(26px, 9999px, 187px, 0);
+   }
+
+   40% {
+      clip: rect(147px, 9999px, 137px, 0);
+   }
+
+   45% {
+      clip: rect(31px, 9999px, 52px, 0);
+   }
+
+   50% {
+      clip: rect(191px, 9999px, 109px, 0);
+   }
+
+   55% {
+      clip: rect(74px, 9999px, 54px, 0);
+   }
+
+   60% {
+      clip: rect(145px, 9999px, 75px, 0);
+   }
+
+   65% {
+      clip: rect(153px, 9999px, 198px, 0);
+   }
+
+   70% {
+      clip: rect(99px, 9999px, 136px, 0);
+   }
+
+   75% {
+      clip: rect(118px, 9999px, 192px, 0);
+   }
+
+   80% {
+      clip: rect(1px, 9999px, 83px, 0);
+   }
+
+   85% {
+      clip: rect(145px, 9999px, 98px, 0);
+   }
+
+   90% {
+      clip: rect(121px, 9999px, 154px, 0);
+   }
+
+   95% {
+      clip: rect(156px, 9999px, 44px, 0);
+   }
+
+   100% {
+      clip: rect(67px, 9999px, 122px, 0);
+   }
+}
+
+@keyframes shift {
+   0%, 40%, 44%, 58%, 61%, 65%, 69%, 73%, 100% {
+      transform: skewX(0deg);
+   }
+
+   41% {
+      transform: skewX(10deg);
+   }
+
+   42% {
+      transform: skewX(-10deg);
+   }
+
+   59% {
+      transform: skewX(40deg) skewY(10deg);
+   }
+
+   60% {
+      transform: skewX(-40deg) skewY(-10deg);
+   }
+
+   63% {
+      transform: skewX(10deg) skewY(-5deg);
+   }
+
+   70% {
+      transform: skewX(-50deg) skewY(-20deg);
+   }
+
+   71% {
+      transform: skewX(10deg) skewY(-10deg);
+   }
+}
+
+#vid {
+  object-fit: fill;
+  box-shadow: 0px 0px 50px rgb(250, 242, 0);
+  border-radius: 20px;
+}
+
+
+
+header {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: #fff;
+  padding: 5rem;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  font-size: 2.8rem;
+  animation: slideDown 0.8s ease-out;
+}
+
+header p {
+  margin-top: 0.8rem;
+  font-size: 1.2rem;
+  opacity: 0;
+  animation: fadeIn 1s ease-out forwards;
+  animation-delay: 0.5s;
+}
+
+/* Navigation */
+nav ul {
+  display: flex;
+  justify-content: center;
+  background: var(--text-color);
+  list-style: none;
+  padding: 0.5rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.8rem 1.2rem;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+  background: var(--accent-color);
+  transform: translateY(-2px);
+}
+
+/* Main Section */
+main {
+  padding: 2rem;
+}
+
+main section {
+  margin-bottom: 2rem;
+}
+
+/* Experiment Section Styling */
+#experiments h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: var(--primary-color);
+  animation: fadeIn 1s ease-out;
+}
+
+.experiment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 1rem;
+}
+
+.experiment-card {
+  background: var(--card-bg);
+  border-radius: 15px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 15px 15px rgb(3, 169, 244);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.experiment-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 45px rgb(213, 13, 13);
+}
+.experiment-card:not(:hover) {
+  opacity: calc(50);
+}
+
+#volexp:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 45px rgb(253, 85, 1);
+}
+
+#lemexp:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 45px rgb(255, 251, 0);
+}
+
+#denexp:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 45px rgb(159, 159, 159);
+}
+#eleexp:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 45px rgb(182, 1, 248);
+}
+
+.Quotes {
+  background-color: rgb(0, 0, 0);
+  height: 400px;
+  width: 95%;
+  margin-left: 2.5%;
+  border: 3px solid white;
+  box-shadow: 0 15px 15px rgb(4, 247, 255);
+  border-radius: 20px;
+}
+.quote-container {
+  position: relative;
+  width: 80%;  
+  height: 250px;  
+  overflow: hidden;
+  margin: 50px auto;
+  border: 2px solid #ddd;
+  border-radius: 20px;
+  font-size: 30px;
+  font-style: italic;
+  text-align: center;
+  background-color: black;
+}
+
+.quote {
+  margin-top: 75px;
+  position: absolute;
+  width: 100%;
+  opacity: 0;
+  animation: rotateQuotes 24s infinite;
+  padding: 20px;
+}
+
+.quote:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.quote:nth-child(2) {
+  animation-delay: 4s;
+}
+
+.quote:nth-child(3) {
+  animation-delay: 8s;
+}
+
+.quote:nth-child(4) {
+  animation-delay: 12s;
+}
+
+.quote:nth-child(5) {
+  animation-delay: 16s;
+}
+
+.quote:nth-child(6) {
+  animation-delay: 20s;
+}
+
+@keyframes rotateQuotes {
+  0% {
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  20% {
+    opacity: 1;
+  }
+  30% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+
+.experiment-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+}
+
+.experiment-icon {
+  font-size: 3rem;
+  margin: 1rem 0;
+  animation: bounce 2s infinite;
+}
+
+.experiment-card h3 {
+  color: var(--text-color);
+  font-size: 1.4rem;
+  margin: 1rem 0;
+}
+
+.experiment-card p {
+  color: #666;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.experiment-details {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.difficulty, .duration {
+  background: #3acc15;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  color: var(--text-color);
+}
+
+.try-button {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+}
+
+.try-button:hover {
+  background: var(--accent-color);
+  transform: scale(1.05);
+}
+
+/* Experiment Grid */
+.experiment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+/* Enhanced Experiment Cards */
+.experiment {
+  background: var(--card-bg);
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.experiment:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(6, 236, 52, 0.778);
+}
+
+.experiment h3 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+}
+
+/* Experiment Sections */
+
+#lemon-battery {
+  background: linear-gradient(to right, #f6d365, #fda085);
+  padding: 2rem;
+  border-radius: 12px;
+  margin: 2rem 0;
+}
+
+#density-tower {
+  background: linear-gradient(to right, #73e1b5, #1ac97a);
+  padding: 2rem;
+  border-radius: 12px;
+  margin: 2rem 0;
+}
+
+#electromagnet-test {
+  background: linear-gradient(to right, #e184eb, #97238c);
+  padding: 2rem;
+  border-radius: 12px;
+  margin: 2rem 0;
+}
+
+#water-purification {
+  background: linear-gradient(to right, #61c364, #13a933);
+  padding: 2rem;
+  border-radius: 12px;
+  margin: 2rem 0;
+}
+
+.experiment-container {
+    display: flex;
+    align-items: flex-start; /* Aligns content and image at the top */
+    gap: 1.5rem; /* Adds space between the text and image */
+    margin-bottom: 2rem; /* Adds spacing below each experiment section */
+  }
+  
+  .experiment-content {
+    flex: 2; /* Makes the text container take up more space */
+  }
+  
+  .experiment-image {
+    flex: 1; /* Restricts the image size */
+    width: 100%; /* Makes the image responsive */
+    max-width: 300px; /* Prevents the image from becoming too large */
+    height: auto;
+    border-radius: 8px; /* Optional: Adds rounded corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Optional: Adds a subtle shadow */
+  }
+  
+  @media (max-width: 768px) {
+    .experiment-container {
+      flex-direction: column; /* Stacks the text and image vertically on smaller screens */
+    }
+    .experiment-image {
+      margin-top: 1rem; /* Adds space above the image in vertical layout */
+    }
+  }
+
+/* New Animation */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Animations */
+@keyframes slideDown {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Responsive Design Improvements */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+  
+  .experiment-grid {
+    grid-template-columns: 1fr;
+    padding: 0.5rem;
+  }
+  
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  nav ul li {
+    margin: 0.5rem 0;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .experiment-grid {
+    grid-template-columns: 1fr;
+    padding: 0.5rem;
+  }
+  
+  .experiment-card {
+    margin: 0.5rem;
+  }
+}
+
+/* Footer Enhancement */
+footer {
+  background: linear-gradient(135deg, var(--text-color), #2c3e50);
+  color: #fff;
+  padding: 1.5rem 0;
+  margin-top: 3rem;
+}
+
+
+
+/* this is the tool bar */
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    overflow-y: scroll;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+@font-face {
+    font-family: Bulletto;
+    src: url(Beautiful\ Dream.otf);
+}
+
+header.nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 40%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(0, 0, 0); 
+    padding: 20px;
+    z-index: 1000;
+    height: 4rem;
+    border-radius: 30px;
+    justify-content: center;
+    margin-left: 30%;
+    margin-top: 1%;
+    box-shadow: 0px 0px 50px green;
+    margin-bottom: 50px;
+}
+nav.links {
+  display: flex;
+  align-items: center;
+  gap: 30px; 
+}
+
+._page {
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+
+.separator {
+  width: 2px;       
+  height: 2rem;     
+  background-color: white;
+}
+.nav .logo {
+    position: relative;
+    font-size: 1.5rem;
+    font-family: Bulletto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-left: 50px;
+}
+
+.nav .logo a {
+    text-decoration: none;
+    color: white;
+}
+
+.links {
+    display: flex;
+    justify-content: end;
+    padding: 0 2rem 0 0;
+    gap: 2rem;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: color 0.2s ease-in-out, transform 0.2s ease;
+}
+
+.links a:hover {
+    transform: scale(1.1);
+    color: rgb(67, 207, 232);
+}
+
+
+#video-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1; 
+  overflow: hidden;
+  background: black; 
+}
+
+
+#video-container video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); 
+  min-width: 100%; 
+  min-height: 100%; 
+  object-fit: cover; 
+}
+
+.content {
+  position: relative;
+  z-index: 1; 
+  color: white;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin-top: 20%;
+}
+
+.content h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+.content p {
+  font-size: 1.5rem;
+}
+
+
+iframe {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+
+.justwrapper {
+  background-color: #000;
+  height: 100vh;
+  padding: 20px 10% 10% 10%;
+  margin:  0 -10% -10% -10% ;
+}
+
+.exp1 {
+  background-color: #000;
+  height: 400px;
+  width: 100%
+}
+
+.sc {
+  display: flex;
+  gap: 20px; 
+  justify-content: space-evenly;
+  margin-top: 50px;
+}
+
+.sc img {
+  border-radius: 50%; 
+  width: 250px;       
+  height: 250px;      
+  object-position: center;
+  border: 5px solid #00ffff;
+}
+.sc img {
+  cursor: pointer;
+}
+.sc img:hover {
+  transform: scale(1.15);  
+  filter: brightness(1.2);
+}
+
+.sc p {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 10px;
+  color: white
+}
+.sc-item {
+  text-align: center;
+  width: 300px;
+}
+.image-container {
+  display: flex; /* Align images in a row */
+  justify-content: space-evenly; /* Space images evenly */
+  width: 90%; /* Optional: Control the width of the container */
+  max-width: 1200px; /* Optional: Set a maximum width */
+}
+
+.image-wrapper {
+  display: flex;
+  flex-direction: column; /* Stack the image and text */
+  align-items: center; /* Center align image and text */
+  text-align: center;
+}
+
+.image-wrapper img {
+  width: 250px; /* Circle diameter */
+  height: 250px; /* Circle diameter */
+  border-radius: 50%; /* Makes the image circular */
+  object-fit: cover; /* Ensures the image fits within the circle */
+  border: 2px solid #ddd; /* Optional: Add a border around the circle */
+  margin-bottom: 10px; /* Space between image and text */
+  transition: transform 0.3s; /* Smooth hover effect */
+}
+
+.image-wrapper img:hover {
+  transform: scale(1.1); /* Slight zoom effect on hover */
+}
+
+.image-wrapper p {
+  font-size: 14px;
+  color: white;
+  margin: 0;
+}
